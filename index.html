@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Universe</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <header>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Electrolize&family=Fragment+Mono&display=swap" rel="stylesheet">
+</header>
+<div id="all">
+    <div id="top">
+        <h1 id="name">MARS</h1>
+    </div>
+    <div id="info">
+        <div id="left" class="info">
+            <h2>Description</h2>
+            <p id="desc">
+                Mars is the fourth planet from the Sun – a dusty, cold, desert world with a very thin atmosphere. Mars is also a dynamic planet with seasons, polar ice caps, canyons, extinct volcanoes, and evidence that it was even more active in the past.
+
+            </p>
+            <h2>Length of Year</h2>
+            <p id="lenghtYear"> 687 Earth Days</p>
+            <h2>Moons</h2>
+            <p id="moons">
+                fobus <br>
+                <img width="30px" src="https://www.pngkit.com/png/full/441-4410958_mars-and-survey-the-red-planets-two-moons.png" alt=""> <br>
+                Deimus <br>
+                <img width="30px" src="https://userscontent2.emaze.com/images/7b7b65e5-81e5-4b3e-8f20-c8d3fbddf5c3/f2f1f8e5-94c7-4df8-aaa1-2e9749a4b90d.png" alt="">
+            </p>
+        </div>
+        <div id="planet">
+            <div id="sun"></div>
+            <div id="mars"></div>
+        </div>
+        <div id="right" class="info">
+            <div id="control">
+                <h2>Rotation Velocity</h2>
+                <input type="range" min="0" value="199" max="300" id="vel" onclick="changeVel(this)">
+                <p id="value" style="margin-top:0;">66%</p>
+            </div>
+            <div id="zomm">
+                <h2>Scale</h2>
+                <input type="range" min="0.01" step="0.01" value="1" max="1.20" id="vel" oninput="changeScale(this)">
+                <p id="valueZomm" style="margin-top:0;">90%</p>
+            </div>
+            <div id="hud">
+                <button onclick="changePlanet('<')">&lt; prev</button>
+                <button onclick="changePlanet('>')">next &gt;</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="back">
+
+</div>
+
+<style id="cssy">
+    :root {
+        --texture: url(https://www.solarsystemscope.com/textures/download/2k_mars.jpg);
+        --shadow: rgba(255, 146, 20, 0.6) 0px 0px 50px 12px,
+            rgb(255, 102, 0) -26px -2px 24px -25px inset,
+            rgba(0, 0, 0, 0.85) -90px -42px 44px 0px inset,
+            rgba(255, 255, 255, 0.93) 15px 6px 6px -13px inset;
+        --hue: hue-rotate(188deg);
+    }
+</style>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.3/vanilla-tilt.min.js'></script><script  src="./script.js"></script>
+
+  </body>
+  
+</html>
